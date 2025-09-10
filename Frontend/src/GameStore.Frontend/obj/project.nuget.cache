@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "EUF6C7DwtD8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\pedro.cortes\\source\\aspnet\\GameStore\\Frontend\\src\\GameStore.Frontend\\GameStore.Frontend.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pedro.cortes\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.server\\8.0.8\\microsoft.aspnetcore.components.webassembly.server.8.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
